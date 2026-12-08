@@ -1,0 +1,8 @@
+{
+  "name": "omniroute",
+  "description": "Route Claude Code tasks across AI providers and models",
+  "version": "0.1.0",
+  "author": {
+    "name": "felipeaugustornunes-lang"
+  }
+}

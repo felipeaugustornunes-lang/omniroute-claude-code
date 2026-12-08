@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "check": "node --check scripts/omniroute.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
